@@ -1,0 +1,1354 @@
+卷 致钛SSD 的文件夹 PATH 列表
+卷序列号为 C8EE-94C2
+D:.
+│  folder_structure.txt
+│  
+└─semi-physics
+    ├─compute_inc_real
+    │  ├─Console1
+    │  │  │  Console1.sln
+    │  │  │  
+    │  │  ├─Console1
+    │  │  │  │  Console1.vfproj
+    │  │  │  │  fort.100
+    │  │  │  │  main.py
+    │  │  │  │  vc120.pdb
+    │  │  │  │  
+    │  │  │  ├─code_BCGS_FFTE_div3
+    │  │  │  │      Add_noise.f90
+    │  │  │  │      BCGSFFT.f90
+    │  │  │  │      bessel.f90
+    │  │  │  │      CommonProgs.f90
+    │  │  │  │      ComputeGreen_Inverse_to_Inverse.f90
+    │  │  │  │      Compute_Inc_InverseDomain.f90
+    │  │  │  │      Compute_Inc_Receiver.f90
+    │  │  │  │      Compute_Sct_Receiver.f90
+    │  │  │  │      FFT_2DGreen.f90
+    │  │  │  │      FFT_2DJ.f90
+    │  │  │  │      global_para_var.f90
+    │  │  │  │      interpolation.f90
+    │  │  │  │      LoadSavePreparedData.f90
+    │  │  │  │      LSM.f90
+    │  │  │  │      Main.f90
+    │  │  │  │      Makefile
+    │  │  │  │      mkl_dfti.f90
+    │  │  │  │      ReadInput.f90
+    │  │  │  │      Reflection.f90
+    │  │  │  │      SpatialGreenEHJ.f90
+    │  │  │  │      SpatialGreenEJ_I2I.f90
+    │  │  │  │      SpectralGreenEHJ.f90
+    │  │  │  │      SpectralGreenEJ_I2I.f90
+    │  │  │  │      
+    │  │  │  ├─Debug
+    │  │  │  │      assemblegreen__genmod.f90
+    │  │  │  │      assemblegreen__genmod.mod
+    │  │  │  │      AsympDW.obj
+    │  │  │  │      BCGSFFT.obj
+    │  │  │  │      bcgsfft__genmod.f90
+    │  │  │  │      bcgsfft__genmod.mod
+    │  │  │  │      bessel.obj
+    │  │  │  │      bessel__genmod.f90
+    │  │  │  │      bessel__genmod.mod
+    │  │  │  │      bes__genmod.f90
+    │  │  │  │      bes__genmod.mod
+    │  │  │  │      bslsdr__genmod.f90
+    │  │  │  │      bslsdr__genmod.mod
+    │  │  │  │      BuildLog.htm
+    │  │  │  │      chebev__genmod.f90
+    │  │  │  │      chebev__genmod.mod
+    │  │  │  │      chebft__genmod.f90
+    │  │  │  │      chebft__genmod.mod
+    │  │  │  │      CommonProgs.obj
+    │  │  │  │      computegej_invtoinv__genmod.f90
+    │  │  │  │      computegej_invtoinv__genmod.mod
+    │  │  │  │      ComputeGreen_Inverse_to_Inverse.obj
+    │  │  │  │      computeinterpolationparagejsct__genmod.f90
+    │  │  │  │      computeinterpolationparagejsct__genmod.mod
+    │  │  │  │      computeinterpolationparagej__genmod.f90
+    │  │  │  │      computeinterpolationparagej__genmod.mod
+    │  │  │  │      computeinterpolationparaghjsct__genmod.f90
+    │  │  │  │      computeinterpolationparaghjsct__genmod.mod
+    │  │  │  │      computeinterpolationparaghj__genmod.f90
+    │  │  │  │      computeinterpolationparaghj__genmod.mod
+    │  │  │  │      computeld__genmod.f90
+    │  │  │  │      computeld__genmod.mod
+    │  │  │  │      Compute_Inc_InverseDomain.obj
+    │  │  │  │      compute_inc_inversedomain__genmod.f90
+    │  │  │  │      compute_inc_inversedomain__genmod.mod
+    │  │  │  │      Compute_Sct_Receiver.obj
+    │  │  │  │      compute_sct_receiver__genmod.f90
+    │  │  │  │      compute_sct_receiver__genmod.mod
+    │  │  │  │      Console1.exe.intermediate.manifest
+    │  │  │  │      Console1.pdb
+    │  │  │  │      directgreenej_i2i__genmod.f90
+    │  │  │  │      directgreenej_i2i__genmod.mod
+    │  │  │  │      directgreenej__genmod.f90
+    │  │  │  │      directgreenej__genmod.mod
+    │  │  │  │      directgreenhj__genmod.f90
+    │  │  │  │      directgreenhj__genmod.mod
+    │  │  │  │      fftpara.mod
+    │  │  │  │      FFT_3DGreen.obj
+    │  │  │  │      FFT_3DJ.obj
+    │  │  │  │      fun0aa__genmod.f90
+    │  │  │  │      fun0aa__genmod.mod
+    │  │  │  │      fun0a__genmod.f90
+    │  │  │  │      fun0a__genmod.mod
+    │  │  │  │      fun1a__genmod.f90
+    │  │  │  │      fun1a__genmod.mod
+    │  │  │  │      fun2a__genmod.f90
+    │  │  │  │      fun2a__genmod.mod
+    │  │  │  │      fun3a__genmod.f90
+    │  │  │  │      fun3a__genmod.mod
+    │  │  │  │      fun4a__genmod.f90
+    │  │  │  │      fun4a__genmod.mod
+    │  │  │  │      fun5a__genmod.f90
+    │  │  │  │      fun5a__genmod.mod
+    │  │  │  │      gejfft__genmod.f90
+    │  │  │  │      gejfft__genmod.mod
+    │  │  │  │      gejs2s__genmod.f90
+    │  │  │  │      gejs2s__genmod.mod
+    │  │  │  │      globalpara.mod
+    │  │  │  │      global_para_var.obj
+    │  │  │  │      gq32a__genmod.f90
+    │  │  │  │      gq32a__genmod.mod
+    │  │  │  │      greenonepointej_i2i__genmod.f90
+    │  │  │  │      greenonepointej_i2i__genmod.mod
+    │  │  │  │      greenonepointej__genmod.f90
+    │  │  │  │      greenonepointej__genmod.mod
+    │  │  │  │      greenonepointhj__genmod.f90
+    │  │  │  │      greenonepointhj__genmod.mod
+    │  │  │  │      greensfunction_compej_by_interpsct__genmod.f90
+    │  │  │  │      greensfunction_compej_by_interpsct__genmod.mod
+    │  │  │  │      greensfunction_compej_by_interp_i2i__genmod.f90
+    │  │  │  │      greensfunction_compej_by_interp_i2i__genmod.mod
+    │  │  │  │      greensfunction_compej_by_interp__genmod.f90
+    │  │  │  │      greensfunction_compej_by_interp__genmod.mod
+    │  │  │  │      greensfunction_compej__genmod.f90
+    │  │  │  │      greensfunction_compej__genmod.mod
+    │  │  │  │      greensfunction_comphj_by_interpsct__genmod.f90
+    │  │  │  │      greensfunction_comphj_by_interpsct__genmod.mod
+    │  │  │  │      greensfunction_comphj_by_interp__genmod.f90
+    │  │  │  │      greensfunction_comphj_by_interp__genmod.mod
+    │  │  │  │      greensfunction_comphj__genmod.f90
+    │  │  │  │      greensfunction_comphj__genmod.mod
+    │  │  │  │      handel_singularityej_i2i__genmod.f90
+    │  │  │  │      handel_singularityej_i2i__genmod.mod
+    │  │  │  │      handel_singularityej__genmod.f90
+    │  │  │  │      handel_singularityej__genmod.mod
+    │  │  │  │      handel_singularityhj__genmod.f90
+    │  │  │  │      handel_singularityhj__genmod.mod
+    │  │  │  │      handle_zz__genmod.f90
+    │  │  │  │      handle_zz__genmod.mod
+    │  │  │  │      iln__genmod.f90
+    │  │  │  │      iln__genmod.mod
+    │  │  │  │      inputimpedance__genmod.f90
+    │  │  │  │      inputimpedance__genmod.mod
+    │  │  │  │      insegarz__genmod.f90
+    │  │  │  │      insegarz__genmod.mod
+    │  │  │  │      interpolation.obj
+    │  │  │  │      interpolationsct.obj
+    │  │  │  │      interpolationsetupsct__genmod.f90
+    │  │  │  │      interpolationsetupsct__genmod.mod
+    │  │  │  │      interpolationsetup__genmod.f90
+    │  │  │  │      interpolationsetup__genmod.mod
+    │  │  │  │      interpolation_compejsct__genmod.f90
+    │  │  │  │      interpolation_compejsct__genmod.mod
+    │  │  │  │      interpolation_compej_i2i__genmod.f90
+    │  │  │  │      interpolation_compej_i2i__genmod.mod
+    │  │  │  │      interpolation_compej__genmod.f90
+    │  │  │  │      interpolation_compej__genmod.mod
+    │  │  │  │      interpolation_comphjsct__genmod.f90
+    │  │  │  │      interpolation_comphjsct__genmod.mod
+    │  │  │  │      interpolation_comphj__genmod.f90
+    │  │  │  │      interpolation_comphj__genmod.mod
+    │  │  │  │      jfft__genmod.f90
+    │  │  │  │      jfft__genmod.mod
+    │  │  │  │      layerno2__genmod.f90
+    │  │  │  │      layerno2__genmod.mod
+    │  │  │  │      lineinteej_i2i__genmod.f90
+    │  │  │  │      lineinteej_i2i__genmod.mod
+    │  │  │  │      lineinteej__genmod.f90
+    │  │  │  │      lineinteej__genmod.mod
+    │  │  │  │      lineintehj__genmod.f90
+    │  │  │  │      lineintehj__genmod.mod
+    │  │  │  │      loadprepareddata1st__genmod.f90
+    │  │  │  │      loadprepareddata1st__genmod.mod
+    │  │  │  │      loadprepareddata2nd__genmod.f90
+    │  │  │  │      loadprepareddata2nd__genmod.mod
+    │  │  │  │      LoadSavePreparedData.obj
+    │  │  │  │      Main.obj
+    │  │  │  │      mkl_dfti.mod
+    │  │  │  │      mkl_dfti.obj
+    │  │  │  │      mkl_dft_type.mod
+    │  │  │  │      process_ckz__genmod.f90
+    │  │  │  │      process_ckz__genmod.mod
+    │  │  │  │      ReadInput.obj
+    │  │  │  │      readinputparameter1__genmod.f90
+    │  │  │  │      readinputparameter1__genmod.mod
+    │  │  │  │      readinputparameter2__genmod.f90
+    │  │  │  │      readinputparameter2__genmod.mod
+    │  │  │  │      Reflection.obj
+    │  │  │  │      refl__genmod.f90
+    │  │  │  │      refl__genmod.mod
+    │  │  │  │      r_left__genmod.f90
+    │  │  │  │      r_left__genmod.mod
+    │  │  │  │      r_right__genmod.f90
+    │  │  │  │      r_right__genmod.mod
+    │  │  │  │      saveprepareddata1st__genmod.f90
+    │  │  │  │      saveprepareddata1st__genmod.mod
+    │  │  │  │      saveprepareddata2nd__genmod.f90
+    │  │  │  │      saveprepareddata2nd__genmod.mod
+    │  │  │  │      SpatialGreenEJ.obj
+    │  │  │  │      SpatialGreenEJ_Inverse_to_inverse.obj
+    │  │  │  │      SpatialGreenHJ.obj
+    │  │  │  │      SpatialGreensct.obj
+    │  │  │  │      SpectralGreen.obj
+    │  │  │  │      spectral__genmod.f90
+    │  │  │  │      spectral__genmod.mod
+    │  │  │  │      zk24__genmod.f90
+    │  │  │  │      zk24__genmod.mod
+    │  │  │  │      zk32__genmod.f90
+    │  │  │  │      zk32__genmod.mod
+    │  │  │  │      
+    │  │  │  └─x64
+    │  │  │      ├─Debug
+    │  │  │      │      Add_noise.obj
+    │  │  │      │      add_noise__genmod.f90
+    │  │  │      │      add_noise__genmod.mod
+    │  │  │      │      assemblegreen__genmod.f90
+    │  │  │      │      assemblegreen__genmod.mod
+    │  │  │      │      BCGSFFT.obj
+    │  │  │      │      bcgsfft__genmod.f90
+    │  │  │      │      bcgsfft__genmod.mod
+    │  │  │      │      bessel.obj
+    │  │  │      │      bessel__genmod.f90
+    │  │  │      │      bessel__genmod.mod
+    │  │  │      │      bes__genmod.f90
+    │  │  │      │      bes__genmod.mod
+    │  │  │      │      bslsdr__genmod.f90
+    │  │  │      │      bslsdr__genmod.mod
+    │  │  │      │      BuildLog.htm
+    │  │  │      │      cg__genmod.f90
+    │  │  │      │      cg__genmod.mod
+    │  │  │      │      chebev__genmod.f90
+    │  │  │      │      chebev__genmod.mod
+    │  │  │      │      chebft__genmod.f90
+    │  │  │      │      chebft__genmod.mod
+    │  │  │      │      CommonProgs.obj
+    │  │  │      │      computegej_invtoinv__genmod.f90
+    │  │  │      │      computegej_invtoinv__genmod.mod
+    │  │  │      │      ComputeGreen_Inverse_to_Inverse.obj
+    │  │  │      │      computeinterpolationparagehj__genmod.f90
+    │  │  │      │      computeinterpolationparagehj__genmod.mod
+    │  │  │      │      computelj__genmod.f90
+    │  │  │      │      computelj__genmod.mod
+    │  │  │      │      Compute_Inc_InverseDomain.obj
+    │  │  │      │      compute_inc_inversedomain__genmod.f90
+    │  │  │      │      compute_inc_inversedomain__genmod.mod
+    │  │  │      │      Compute_Inc_Receiver.obj
+    │  │  │      │      compute_inc_receiver__genmod.f90
+    │  │  │      │      compute_inc_receiver__genmod.mod
+    │  │  │      │      Compute_Sct_Receiver.obj
+    │  │  │      │      compute_sct_receiver__genmod.f90
+    │  │  │      │      compute_sct_receiver__genmod.mod
+    │  │  │      │      Console1.exe
+    │  │  │      │      Console1.exe.intermediate.manifest
+    │  │  │      │      Console1.pdb
+    │  │  │      │      fftpara.mod
+    │  │  │      │      FFT_2DGreen.obj
+    │  │  │      │      FFT_2DJ.obj
+    │  │  │      │      fun0a__genmod.f90
+    │  │  │      │      fun0a__genmod.mod
+    │  │  │      │      fun1a__genmod.f90
+    │  │  │      │      fun1a__genmod.mod
+    │  │  │      │      fun2a__genmod.f90
+    │  │  │      │      fun2a__genmod.mod
+    │  │  │      │      fun3a__genmod.f90
+    │  │  │      │      fun3a__genmod.mod
+    │  │  │      │      fun4a__genmod.f90
+    │  │  │      │      fun4a__genmod.mod
+    │  │  │      │      fun5a__genmod.f90
+    │  │  │      │      fun5a__genmod.mod
+    │  │  │      │      gejfft__genmod.f90
+    │  │  │      │      gejfft__genmod.mod
+    │  │  │      │      gejs2s__genmod.f90
+    │  │  │      │      gejs2s__genmod.mod
+    │  │  │      │      globalpara.mod
+    │  │  │      │      global_para_var.obj
+    │  │  │      │      gq32a__genmod.f90
+    │  │  │      │      gq32a__genmod.mod
+    │  │  │      │      greenonepointehj__genmod.f90
+    │  │  │      │      greenonepointehj__genmod.mod
+    │  │  │      │      greenonepointej_i2i__genmod.f90
+    │  │  │      │      greenonepointej_i2i__genmod.mod
+    │  │  │      │      greensfunction_compehj_by_interp__genmod.f90
+    │  │  │      │      greensfunction_compehj_by_interp__genmod.mod
+    │  │  │      │      greensfunction_compehj__genmod.f90
+    │  │  │      │      greensfunction_compehj__genmod.mod
+    │  │  │      │      greensfunction_compej_i2i_by_interp__genmod.f90
+    │  │  │      │      greensfunction_compej_i2i_by_interp__genmod.mod
+    │  │  │      │      greensfunction_compej_i2i__genmod.f90
+    │  │  │      │      greensfunction_compej_i2i__genmod.mod
+    │  │  │      │      iln__genmod.f90
+    │  │  │      │      iln__genmod.mod
+    │  │  │      │      inputimpedance__genmod.f90
+    │  │  │      │      inputimpedance__genmod.mod
+    │  │  │      │      insegarz__genmod.f90
+    │  │  │      │      insegarz__genmod.mod
+    │  │  │      │      interpolation.obj
+    │  │  │      │      interpolationsetup__genmod.f90
+    │  │  │      │      interpolationsetup__genmod.mod
+    │  │  │      │      interpolation_compehj__genmod.f90
+    │  │  │      │      interpolation_compehj__genmod.mod
+    │  │  │      │      interpolation_compej_i2i__genmod.f90
+    │  │  │      │      interpolation_compej_i2i__genmod.mod
+    │  │  │      │      inv__genmod.f90
+    │  │  │      │      inv__genmod.mod
+    │  │  │      │      jfft__genmod.f90
+    │  │  │      │      jfft__genmod.mod
+    │  │  │      │      layerno2__genmod.f90
+    │  │  │      │      layerno2__genmod.mod
+    │  │  │      │      lineinteehj__genmod.f90
+    │  │  │      │      lineinteehj__genmod.mod
+    │  │  │      │      lineinteej_i2i__genmod.f90
+    │  │  │      │      lineinteej_i2i__genmod.mod
+    │  │  │      │      loadprepareddata1st__genmod.f90
+    │  │  │      │      loadprepareddata1st__genmod.mod
+    │  │  │      │      loadprepareddata2nd__genmod.f90
+    │  │  │      │      loadprepareddata2nd__genmod.mod
+    │  │  │      │      LoadSavePreparedData.obj
+    │  │  │      │      LSM.obj
+    │  │  │      │      lsm_cg__genmod.f90
+    │  │  │      │      lsm_cg__genmod.mod
+    │  │  │      │      lsm_inv__genmod.f90
+    │  │  │      │      lsm_inv__genmod.mod
+    │  │  │      │      lsm_pinv__genmod.f90
+    │  │  │      │      lsm_pinv__genmod.mod
+    │  │  │      │      lsm_svd__genmod.f90
+    │  │  │      │      lsm_svd__genmod.mod
+    │  │  │      │      Main.obj
+    │  │  │      │      mkl_dfti.mod
+    │  │  │      │      mkl_dfti.obj
+    │  │  │      │      mkl_dft_type.mod
+    │  │  │      │      process_ckz__genmod.f90
+    │  │  │      │      process_ckz__genmod.mod
+    │  │  │      │      random_normal__genmod.f90
+    │  │  │      │      random_normal__genmod.mod
+    │  │  │      │      ReadInput.obj
+    │  │  │      │      readinputparameter1__genmod.f90
+    │  │  │      │      readinputparameter1__genmod.mod
+    │  │  │      │      readinputparameter2__genmod.f90
+    │  │  │      │      readinputparameter2__genmod.mod
+    │  │  │      │      read_sct__genmod.f90
+    │  │  │      │      read_sct__genmod.mod
+    │  │  │      │      Reflection.obj
+    │  │  │      │      refl__genmod.f90
+    │  │  │      │      refl__genmod.mod
+    │  │  │      │      r_left__genmod.f90
+    │  │  │      │      r_left__genmod.mod
+    │  │  │      │      r_right__genmod.f90
+    │  │  │      │      r_right__genmod.mod
+    │  │  │      │      saveprepareddata1st__genmod.f90
+    │  │  │      │      saveprepareddata1st__genmod.mod
+    │  │  │      │      saveprepareddata2nd__genmod.f90
+    │  │  │      │      saveprepareddata2nd__genmod.mod
+    │  │  │      │      SpatialGreenEHJ.obj
+    │  │  │      │      SpatialGreenEJ_I2I.obj
+    │  │  │      │      spectralehj__genmod.f90
+    │  │  │      │      spectralehj__genmod.mod
+    │  │  │      │      spectralej_i2i__genmod.f90
+    │  │  │      │      spectralej_i2i__genmod.mod
+    │  │  │      │      SpectralGreenEHJ.obj
+    │  │  │      │      SpectralGreenEJ_I2I.obj
+    │  │  │      │      zk24__genmod.f90
+    │  │  │      │      zk24__genmod.mod
+    │  │  │      │      zk32__genmod.f90
+    │  │  │      │      zk32__genmod.mod
+    │  │  │      │      
+    │  │  │      └─Release
+    │  │  │              BCGSFFT.obj
+    │  │  │              bessel.obj
+    │  │  │              BuildLog.htm
+    │  │  │              CommonProgs.obj
+    │  │  │              ComputeGreen_Inverse_to_Inverse.obj
+    │  │  │              Compute_Inc_InverseDomain.obj
+    │  │  │              Compute_Sct_Receiver.obj
+    │  │  │              Console1.exe
+    │  │  │              Console1.exe.intermediate.manifest
+    │  │  │              fftpara.mod
+    │  │  │              FFT_2DGreen.obj
+    │  │  │              FFT_2DJ.obj
+    │  │  │              globalpara.mod
+    │  │  │              global_para_var.obj
+    │  │  │              interpolation.obj
+    │  │  │              LoadSavePreparedData.obj
+    │  │  │              LSM.obj
+    │  │  │              Main.obj
+    │  │  │              mkl_dfti.mod
+    │  │  │              mkl_dfti.obj
+    │  │  │              mkl_dft_type.mod
+    │  │  │              ReadInput.obj
+    │  │  │              Reflection.obj
+    │  │  │              SpatialGreenEHJ.obj
+    │  │  │              SpatialGreenEJ_I2I.obj
+    │  │  │              SpectralGreenEHJ.obj
+    │  │  │              SpectralGreenEJ_I2I.obj
+    │  │  │              
+    │  │  ├─input
+    │  │  │      cell.inp
+    │  │  │      forwardconfig.inp
+    │  │  │      freq.inp
+    │  │  │      generatereceiver.m
+    │  │  │      generatesupport.m
+    │  │  │      index.inp
+    │  │  │      inverseconfig.inp
+    │  │  │      layerconfig.inp
+    │  │  │      rloc.inp
+    │  │  │      scatterer.inp
+    │  │  │      support.inp
+    │  │  │      tloc.inp
+    │  │  │      
+    │  │  └─output
+    │  │          EHinc_fre1.dat
+    │  │          Einc_recv_fre1.dat
+    │  │          errorbcgs.dat
+    │  │          Esctz_fre1.dat
+    │  │          Etot_fre1.dat
+    │  │          plotsupport.m
+    │  │          
+    │  └─__MACOSX
+    │      └─Console1
+    │          │  ._Console1.v12.suo
+    │          │  
+    │          ├─Console1
+    │          │  │  ._Console1.u2d
+    │          │  │  
+    │          │  └─code_BCGS_FFTE_div3
+    │          │          ._.DS_Store
+    │          │          ._AsympDW.f90
+    │          │          ._BCGSFFT.f90
+    │          │          ._bessel.f90
+    │          │          ._CommonProgs.f90
+    │          │          ._ComputeGreen_Inverse_to_Inverse.f90
+    │          │          ._Compute_Inc_InverseDomain.f90
+    │          │          ._Compute_Sct_Receiver.f90
+    │          │          ._fftpara.mod
+    │          │          ._FFT_3DGreen.f90
+    │          │          ._FFT_3DJ.f90
+    │          │          ._globalpara.mod
+    │          │          ._global_para_var.f90
+    │          │          ._interpolation.f90
+    │          │          ._interpolationsct.f90
+    │          │          ._LoadSavePreparedData.f90
+    │          │          ._Main.f90
+    │          │          ._Makefile
+    │          │          ._mkl_dfti.f90
+    │          │          ._mkl_dfti.mod
+    │          │          ._mkl_dft_type.mod
+    │          │          ._Reflection.f90
+    │          │          ._SpatialGreenEJ.f90
+    │          │          ._SpatialGreenEJ_Inverse_to_inverse.f90
+    │          │          ._SpatialGreenHJ.f90
+    │          │          ._SpatialGreensct.f90
+    │          │          ._SpectralGreen.f90
+    │          │          ._测试卷积代码.txt
+    │          │          ._测试卷积代码2.txt
+    │          │          
+    │          ├─input
+    │          │      ._cell.inp
+    │          │      ._forwardconfig.inp
+    │          │      ._layerconfig.inp
+    │          │      ._scatterer.inp
+    │          │      ._tloc.inp
+    │          │      
+    │          └─output
+    │                  ._Einc_fre1.dat
+    │                  
+    ├─data_process
+    │      Einc_recv_fre1.dat
+    │      Esct.inp
+    │      Esctz_fre1.dat
+    │      e_new.txt
+    │      e_new_1g.txt
+    │      e_new_2g.txt
+    │      e_new_3g.txt
+    │      e_new_5g.txt
+    │      index.inp
+    │      plotsupport.m
+    │      process_data.m
+    │      process_data.py
+    │      rloc.inp
+    │      support.inp
+    │      tloc.inp
+    │      
+    ├─gendata
+    │  └─Console1
+    │      │  Console1.sln
+    │      │  备注.txt
+    │      │  
+    │      ├─Console1
+    │      │  │  Console1.vfproj
+    │      │  │  convert2h5.py
+    │      │  │  fort.100
+    │      │  │  gen_data.py
+    │      │  │  vc120.pdb
+    │      │  │  
+    │      │  ├─code_BCGS_FFTE_div3
+    │      │  │      AssembleMatrixL.f90
+    │      │  │      BCGSFFT.f90
+    │      │  │      bessel.f90
+    │      │  │      CommonProgs.f90
+    │      │  │      ComputeGreen_Inverse_to_Inverse.f90
+    │      │  │      ComputeGreen_Sct_Receiver.f90
+    │      │  │      Compute_Inc_InverseDomain.f90
+    │      │  │      Compute_Sct_Receiver.f90
+    │      │  │      FFT_2DGreen.f90
+    │      │  │      FFT_2DJ.f90
+    │      │  │      global_para_var.f90
+    │      │  │      interpolation.f90
+    │      │  │      Inversion_common.f90
+    │      │  │      LoadSavePreparedData.f90
+    │      │  │      Main.f90
+    │      │  │      Makefile
+    │      │  │      mkl_dfti.f90
+    │      │  │      ReadInput.f90
+    │      │  │      Reflection.f90
+    │      │  │      SpatialGreenEHJ.f90
+    │      │  │      SpatialGreenEJ_I2I.f90
+    │      │  │      SpectralGreenEHJ.f90
+    │      │  │      SpectralGreenEJ_I2I.f90
+    │      │  │      
+    │      │  ├─Debug
+    │      │  │      assembleelem__genmod.f90
+    │      │  │      assembleelem__genmod.mod
+    │      │  │      assemblegreen__genmod.f90
+    │      │  │      assemblegreen__genmod.mod
+    │      │  │      AssembleMatrixL.obj
+    │      │  │      assemblematrixl__genmod.f90
+    │      │  │      assemblematrixl__genmod.mod
+    │      │  │      BCGSFFT.obj
+    │      │  │      bcgsfft__genmod.f90
+    │      │  │      bcgsfft__genmod.mod
+    │      │  │      bessel.obj
+    │      │  │      bessel__genmod.f90
+    │      │  │      bessel__genmod.mod
+    │      │  │      bes__genmod.f90
+    │      │  │      bes__genmod.mod
+    │      │  │      bslsdr__genmod.f90
+    │      │  │      bslsdr__genmod.mod
+    │      │  │      BuildLog.htm
+    │      │  │      chebev__genmod.f90
+    │      │  │      chebev__genmod.mod
+    │      │  │      chebft__genmod.f90
+    │      │  │      chebft__genmod.mod
+    │      │  │      CommonProgs.obj
+    │      │  │      computegej_invtoinv__genmod.f90
+    │      │  │      computegej_invtoinv__genmod.mod
+    │      │  │      ComputeGreen_Inverse_to_Inverse.obj
+    │      │  │      ComputeGreen_Sct_Receiver.obj
+    │      │  │      computegreen_sct_receiver__genmod.f90
+    │      │  │      computegreen_sct_receiver__genmod.mod
+    │      │  │      computeinterpolationparagehj__genmod.f90
+    │      │  │      computeinterpolationparagehj__genmod.mod
+    │      │  │      computelj__genmod.f90
+    │      │  │      computelj__genmod.mod
+    │      │  │      Compute_Inc_InverseDomain.obj
+    │      │  │      compute_inc_inversedomain__genmod.f90
+    │      │  │      compute_inc_inversedomain__genmod.mod
+    │      │  │      Compute_Sct_Receiver.obj
+    │      │  │      compute_sct_receiver__genmod.f90
+    │      │  │      compute_sct_receiver__genmod.mod
+    │      │  │      compute_tot_inverse__genmod.f90
+    │      │  │      compute_tot_inverse__genmod.mod
+    │      │  │      Console1.exe
+    │      │  │      Console1.exe.intermediate.manifest
+    │      │  │      Console1.pdb
+    │      │  │      elem__genmod.f90
+    │      │  │      elem__genmod.mod
+    │      │  │      fftpara.mod
+    │      │  │      FFT_2DGreen.obj
+    │      │  │      FFT_2DJ.obj
+    │      │  │      fun0a__genmod.f90
+    │      │  │      fun0a__genmod.mod
+    │      │  │      fun1a__genmod.f90
+    │      │  │      fun1a__genmod.mod
+    │      │  │      fun2a__genmod.f90
+    │      │  │      fun2a__genmod.mod
+    │      │  │      fun3a__genmod.f90
+    │      │  │      fun3a__genmod.mod
+    │      │  │      fun4a__genmod.f90
+    │      │  │      fun4a__genmod.mod
+    │      │  │      fun5a__genmod.f90
+    │      │  │      fun5a__genmod.mod
+    │      │  │      gejfft__genmod.f90
+    │      │  │      gejfft__genmod.mod
+    │      │  │      gejs2s__genmod.f90
+    │      │  │      gejs2s__genmod.mod
+    │      │  │      globalpara.mod
+    │      │  │      global_para_var.obj
+    │      │  │      gq32a__genmod.f90
+    │      │  │      gq32a__genmod.mod
+    │      │  │      greenonepointehj__genmod.f90
+    │      │  │      greenonepointehj__genmod.mod
+    │      │  │      greenonepointej_i2i__genmod.f90
+    │      │  │      greenonepointej_i2i__genmod.mod
+    │      │  │      greensfunction_compehj_by_interp__genmod.f90
+    │      │  │      greensfunction_compehj_by_interp__genmod.mod
+    │      │  │      greensfunction_compehj__genmod.f90
+    │      │  │      greensfunction_compehj__genmod.mod
+    │      │  │      greensfunction_compej_i2i_by_interp__genmod.f90
+    │      │  │      greensfunction_compej_i2i_by_interp__genmod.mod
+    │      │  │      greensfunction_compej_i2i__genmod.f90
+    │      │  │      greensfunction_compej_i2i__genmod.mod
+    │      │  │      iln__genmod.f90
+    │      │  │      iln__genmod.mod
+    │      │  │      inputimpedance__genmod.f90
+    │      │  │      inputimpedance__genmod.mod
+    │      │  │      insegarz__genmod.f90
+    │      │  │      insegarz__genmod.mod
+    │      │  │      interpolation.obj
+    │      │  │      interpolationsetup__genmod.f90
+    │      │  │      interpolationsetup__genmod.mod
+    │      │  │      interpolation_compehj__genmod.f90
+    │      │  │      interpolation_compehj__genmod.mod
+    │      │  │      interpolation_compej_i2i__genmod.f90
+    │      │  │      interpolation_compej_i2i__genmod.mod
+    │      │  │      Inversion_common.obj
+    │      │  │      jfft__genmod.f90
+    │      │  │      jfft__genmod.mod
+    │      │  │      layerno2__genmod.f90
+    │      │  │      layerno2__genmod.mod
+    │      │  │      lineinteehj__genmod.f90
+    │      │  │      lineinteehj__genmod.mod
+    │      │  │      lineinteej_i2i__genmod.f90
+    │      │  │      lineinteej_i2i__genmod.mod
+    │      │  │      LoadSavePreparedData.obj
+    │      │  │      Main.obj
+    │      │  │      mkl_dfti.mod
+    │      │  │      mkl_dfti.obj
+    │      │  │      mkl_dft_type.mod
+    │      │  │      process_ckz__genmod.f90
+    │      │  │      process_ckz__genmod.mod
+    │      │  │      ReadInput.obj
+    │      │  │      readinputparameter1__genmod.f90
+    │      │  │      readinputparameter1__genmod.mod
+    │      │  │      readinputparameter2__genmod.f90
+    │      │  │      readinputparameter2__genmod.mod
+    │      │  │      Reflection.obj
+    │      │  │      refl__genmod.f90
+    │      │  │      refl__genmod.mod
+    │      │  │      r_left__genmod.f90
+    │      │  │      r_left__genmod.mod
+    │      │  │      r_right__genmod.f90
+    │      │  │      r_right__genmod.mod
+    │      │  │      savemeasureddata__genmod.f90
+    │      │  │      savemeasureddata__genmod.mod
+    │      │  │      savetruepara__genmod.f90
+    │      │  │      savetruepara__genmod.mod
+    │      │  │      SpatialGreenEHJ.obj
+    │      │  │      SpatialGreenEJ_I2I.obj
+    │      │  │      spectralehj__genmod.f90
+    │      │  │      spectralehj__genmod.mod
+    │      │  │      spectralej_i2i__genmod.f90
+    │      │  │      spectralej_i2i__genmod.mod
+    │      │  │      SpectralGreenEHJ.obj
+    │      │  │      SpectralGreenEJ_I2I.obj
+    │      │  │      zk24__genmod.f90
+    │      │  │      zk24__genmod.mod
+    │      │  │      zk32__genmod.f90
+    │      │  │      zk32__genmod.mod
+    │      │  │      
+    │      │  ├─png
+    │      │  ├─x64
+    │      │  │  ├─Debug
+    │      │  │  │      assembleelem__genmod.f90
+    │      │  │  │      assembleelem__genmod.mod
+    │      │  │  │      assemblegreen__genmod.f90
+    │      │  │  │      assemblegreen__genmod.mod
+    │      │  │  │      AssembleMatrixL.obj
+    │      │  │  │      assemblematrixl__genmod.f90
+    │      │  │  │      assemblematrixl__genmod.mod
+    │      │  │  │      BCGSFFT.obj
+    │      │  │  │      bcgsfft__genmod.f90
+    │      │  │  │      bcgsfft__genmod.mod
+    │      │  │  │      bessel.obj
+    │      │  │  │      bessel__genmod.f90
+    │      │  │  │      bessel__genmod.mod
+    │      │  │  │      bes__genmod.f90
+    │      │  │  │      bes__genmod.mod
+    │      │  │  │      bslsdr__genmod.f90
+    │      │  │  │      bslsdr__genmod.mod
+    │      │  │  │      BuildLog.htm
+    │      │  │  │      chebev__genmod.f90
+    │      │  │  │      chebev__genmod.mod
+    │      │  │  │      chebft__genmod.f90
+    │      │  │  │      chebft__genmod.mod
+    │      │  │  │      check_assemble__genmod.f90
+    │      │  │  │      check_assemble__genmod.mod
+    │      │  │  │      CommonProgs.obj
+    │      │  │  │      computegej_invtoinv__genmod.f90
+    │      │  │  │      computegej_invtoinv__genmod.mod
+    │      │  │  │      ComputeGreen_Inverse_to_Inverse.obj
+    │      │  │  │      ComputeGreen_Sct_Receiver.obj
+    │      │  │  │      computegreen_sct_receiver__genmod.f90
+    │      │  │  │      computegreen_sct_receiver__genmod.mod
+    │      │  │  │      computeinterpolationparagehj__genmod.f90
+    │      │  │  │      computeinterpolationparagehj__genmod.mod
+    │      │  │  │      computelj__genmod.f90
+    │      │  │  │      computelj__genmod.mod
+    │      │  │  │      Compute_Inc_InverseDomain.obj
+    │      │  │  │      compute_inc_inversedomain__genmod.f90
+    │      │  │  │      compute_inc_inversedomain__genmod.mod
+    │      │  │  │      Compute_Sct_Receiver.obj
+    │      │  │  │      compute_sct_receiver__genmod.f90
+    │      │  │  │      compute_sct_receiver__genmod.mod
+    │      │  │  │      compute_tot_inverse__genmod.f90
+    │      │  │  │      compute_tot_inverse__genmod.mod
+    │      │  │  │      Console1.exe
+    │      │  │  │      Console1.exe.intermediate.manifest
+    │      │  │  │      Console1.pdb
+    │      │  │  │      elem__genmod.f90
+    │      │  │  │      elem__genmod.mod
+    │      │  │  │      fftpara.mod
+    │      │  │  │      FFT_2DGreen.obj
+    │      │  │  │      FFT_2DJ.obj
+    │      │  │  │      fun0a__genmod.f90
+    │      │  │  │      fun0a__genmod.mod
+    │      │  │  │      fun1a__genmod.f90
+    │      │  │  │      fun1a__genmod.mod
+    │      │  │  │      fun2a__genmod.f90
+    │      │  │  │      fun2a__genmod.mod
+    │      │  │  │      fun3a__genmod.f90
+    │      │  │  │      fun3a__genmod.mod
+    │      │  │  │      fun4a__genmod.f90
+    │      │  │  │      fun4a__genmod.mod
+    │      │  │  │      fun5a__genmod.f90
+    │      │  │  │      fun5a__genmod.mod
+    │      │  │  │      gejfft__genmod.f90
+    │      │  │  │      gejfft__genmod.mod
+    │      │  │  │      gejs2s__genmod.f90
+    │      │  │  │      gejs2s__genmod.mod
+    │      │  │  │      globalpara.mod
+    │      │  │  │      global_para_var.obj
+    │      │  │  │      gq32a__genmod.f90
+    │      │  │  │      gq32a__genmod.mod
+    │      │  │  │      greenonepointehj__genmod.f90
+    │      │  │  │      greenonepointehj__genmod.mod
+    │      │  │  │      greenonepointej_i2i__genmod.f90
+    │      │  │  │      greenonepointej_i2i__genmod.mod
+    │      │  │  │      greensfunction_compehj_by_interp__genmod.f90
+    │      │  │  │      greensfunction_compehj_by_interp__genmod.mod
+    │      │  │  │      greensfunction_compehj__genmod.f90
+    │      │  │  │      greensfunction_compehj__genmod.mod
+    │      │  │  │      greensfunction_compej_i2i_by_interp__genmod.f90
+    │      │  │  │      greensfunction_compej_i2i_by_interp__genmod.mod
+    │      │  │  │      greensfunction_compej_i2i__genmod.f90
+    │      │  │  │      greensfunction_compej_i2i__genmod.mod
+    │      │  │  │      iln__genmod.f90
+    │      │  │  │      iln__genmod.mod
+    │      │  │  │      inputimpedance__genmod.f90
+    │      │  │  │      inputimpedance__genmod.mod
+    │      │  │  │      insegarz__genmod.f90
+    │      │  │  │      insegarz__genmod.mod
+    │      │  │  │      interpolation.obj
+    │      │  │  │      interpolationsetup__genmod.f90
+    │      │  │  │      interpolationsetup__genmod.mod
+    │      │  │  │      interpolation_compehj__genmod.f90
+    │      │  │  │      interpolation_compehj__genmod.mod
+    │      │  │  │      interpolation_compej_i2i__genmod.f90
+    │      │  │  │      interpolation_compej_i2i__genmod.mod
+    │      │  │  │      Inversion_common.obj
+    │      │  │  │      jfft__genmod.f90
+    │      │  │  │      jfft__genmod.mod
+    │      │  │  │      layerno2__genmod.f90
+    │      │  │  │      layerno2__genmod.mod
+    │      │  │  │      lineinteehj__genmod.f90
+    │      │  │  │      lineinteehj__genmod.mod
+    │      │  │  │      lineinteej_i2i__genmod.f90
+    │      │  │  │      lineinteej_i2i__genmod.mod
+    │      │  │  │      LoadSavePreparedData.obj
+    │      │  │  │      Main.obj
+    │      │  │  │      mkl_dfti.mod
+    │      │  │  │      mkl_dfti.obj
+    │      │  │  │      mkl_dft_type.mod
+    │      │  │  │      process_ckz__genmod.f90
+    │      │  │  │      process_ckz__genmod.mod
+    │      │  │  │      ReadInput.obj
+    │      │  │  │      readinputparameter1__genmod.f90
+    │      │  │  │      readinputparameter1__genmod.mod
+    │      │  │  │      readinputparameter2__genmod.f90
+    │      │  │  │      readinputparameter2__genmod.mod
+    │      │  │  │      Reflection.obj
+    │      │  │  │      refl__genmod.f90
+    │      │  │  │      refl__genmod.mod
+    │      │  │  │      r_left__genmod.f90
+    │      │  │  │      r_left__genmod.mod
+    │      │  │  │      r_right__genmod.f90
+    │      │  │  │      r_right__genmod.mod
+    │      │  │  │      saveeysct_bim__genmod.f90
+    │      │  │  │      saveeysct_bim__genmod.mod
+    │      │  │  │      savemeasureddata__genmod.f90
+    │      │  │  │      savemeasureddata__genmod.mod
+    │      │  │  │      savetruepara__genmod.f90
+    │      │  │  │      savetruepara__genmod.mod
+    │      │  │  │      SpatialGreenEHJ.obj
+    │      │  │  │      SpatialGreenEJ_I2I.obj
+    │      │  │  │      spectralehj__genmod.f90
+    │      │  │  │      spectralehj__genmod.mod
+    │      │  │  │      spectralej_i2i__genmod.f90
+    │      │  │  │      spectralej_i2i__genmod.mod
+    │      │  │  │      SpectralGreenEHJ.obj
+    │      │  │  │      SpectralGreenEJ_I2I.obj
+    │      │  │  │      zk24__genmod.f90
+    │      │  │  │      zk24__genmod.mod
+    │      │  │  │      zk32__genmod.f90
+    │      │  │  │      zk32__genmod.mod
+    │      │  │  │      
+    │      │  │  └─Release
+    │      │  │          AsympDW.obj
+    │      │  │          AsympDW_correct.obj
+    │      │  │          BCGSFFT.obj
+    │      │  │          bessel.obj
+    │      │  │          BuildLog.htm
+    │      │  │          CommonProgs.obj
+    │      │  │          ComputeGreen_Inverse_to_Inverse.obj
+    │      │  │          Compute_Inc_InverseDomain.obj
+    │      │  │          Compute_Sct_Receiver.obj
+    │      │  │          Console1.exe
+    │      │  │          Console1.exe.intermediate.manifest
+    │      │  │          fftpara.mod
+    │      │  │          FFT_3DGreen.obj
+    │      │  │          FFT_3DJandM.obj
+    │      │  │          globalpara.mod
+    │      │  │          global_para_var.obj
+    │      │  │          interpolation.obj
+    │      │  │          interpolationsct.obj
+    │      │  │          LoadSavePreparedData.obj
+    │      │  │          Main.obj
+    │      │  │          mkl_dfti.mod
+    │      │  │          mkl_dfti.obj
+    │      │  │          mkl_dft_type.mod
+    │      │  │          ReadInput.obj
+    │      │  │          Reflection.obj
+    │      │  │          SpatialGreenEJ.obj
+    │      │  │          SpatialGreenEJ_Inverse_to_inverse.obj
+    │      │  │          SpatialGreenHJ.obj
+    │      │  │          SpatialGreenHJ_Inverse_to_inverse.obj
+    │      │  │          SpatialGreensct.obj
+    │      │  │          SpectralGreen.obj
+    │      │  │          
+    │      │  └─__pycache__
+    │      │          gendata_test.cpython-38.pyc
+    │      │          generatedata.cpython-36.pyc
+    │      │          generatehandwritten.cpython-36.pyc
+    │      │          model.cpython-38.pyc
+    │      │          
+    │      ├─input
+    │      │  │  cell.inp
+    │      │  │  forwardconfig.inp
+    │      │  │  freq.inp
+    │      │  │  generatereceiver.m
+    │      │  │  generatesupport.m
+    │      │  │  layerconfig.inp
+    │      │  │  rloc.inp
+    │      │  │  scatterer.inp
+    │      │  │  tloc.inp
+    │      │  │  true_epsr.inp
+    │      │  │  
+    │      │  └─measureddata
+    │      │          plot_Escty.m
+    │      │          
+    │      └─output
+    │              Compare_Etot_Einc.m
+    │              result.m
+    │              
+    ├─get_matrix
+    │  └─Console1
+    │      │  Console1.sln
+    │      │  备注.txt
+    │      │  
+    │      ├─Console1
+    │      │  │  Console1.vfproj
+    │      │  │  fort.100
+    │      │  │  vc120.pdb
+    │      │  │  
+    │      │  ├─code_BCGS_FFTE_div3
+    │      │  │      AssembleMatrixL.f90
+    │      │  │      BCGSFFT.f90
+    │      │  │      bessel.f90
+    │      │  │      BIM.f90
+    │      │  │      CommonProgs.f90
+    │      │  │      ComputeGreen_Inverse_to_Inverse.f90
+    │      │  │      ComputeGreen_Sct_Receiver.f90
+    │      │  │      Compute_Inc_InverseDomain.f90
+    │      │  │      Compute_Sct_Receiver.f90
+    │      │  │      FFT_2DGreen.f90
+    │      │  │      FFT_2DJ.f90
+    │      │  │      global_para_var.f90
+    │      │  │      interpolation.f90
+    │      │  │      Inversion_common.f90
+    │      │  │      LoadSavePreparedData.f90
+    │      │  │      Main.f90
+    │      │  │      Makefile
+    │      │  │      mkl_dfti.f90
+    │      │  │      ReadInput.f90
+    │      │  │      Reflection.f90
+    │      │  │      SpatialGreenEHJ.f90
+    │      │  │      SpatialGreenEJ_I2I.f90
+    │      │  │      SpectralGreenEHJ.f90
+    │      │  │      SpectralGreenEJ_I2I.f90
+    │      │  │      
+    │      │  ├─Debug
+    │      │  │      assembleelem__genmod.f90
+    │      │  │      assembleelem__genmod.mod
+    │      │  │      assemblegreen__genmod.f90
+    │      │  │      assemblegreen__genmod.mod
+    │      │  │      AssembleMatrixL.obj
+    │      │  │      assemblematrixl__genmod.f90
+    │      │  │      assemblematrixl__genmod.mod
+    │      │  │      BCGSFFT.obj
+    │      │  │      bcgsfft__genmod.f90
+    │      │  │      bcgsfft__genmod.mod
+    │      │  │      bessel.obj
+    │      │  │      bessel__genmod.f90
+    │      │  │      bessel__genmod.mod
+    │      │  │      bes__genmod.f90
+    │      │  │      bes__genmod.mod
+    │      │  │      bslsdr__genmod.f90
+    │      │  │      bslsdr__genmod.mod
+    │      │  │      BuildLog.htm
+    │      │  │      cal_du__genmod.f90
+    │      │  │      cal_du__genmod.mod
+    │      │  │      cal_dwd__genmod.f90
+    │      │  │      cal_dwd__genmod.mod
+    │      │  │      chebev__genmod.f90
+    │      │  │      chebev__genmod.mod
+    │      │  │      chebft__genmod.f90
+    │      │  │      chebft__genmod.mod
+    │      │  │      check_assemble__genmod.f90
+    │      │  │      check_assemble__genmod.mod
+    │      │  │      CommonProgs.obj
+    │      │  │      computegej_invtoinv__genmod.f90
+    │      │  │      computegej_invtoinv__genmod.mod
+    │      │  │      ComputeGreen_Inverse_to_Inverse.obj
+    │      │  │      ComputeGreen_Sct_Receiver.obj
+    │      │  │      computegreen_sct_receiver__genmod.f90
+    │      │  │      computegreen_sct_receiver__genmod.mod
+    │      │  │      computeinterpolationparagehj__genmod.f90
+    │      │  │      computeinterpolationparagehj__genmod.mod
+    │      │  │      computelj__genmod.f90
+    │      │  │      computelj__genmod.mod
+    │      │  │      computer_error__genmod.f90
+    │      │  │      computer_error__genmod.mod
+    │      │  │      computer_modelmisfit__genmod.f90
+    │      │  │      computer_modelmisfit__genmod.mod
+    │      │  │      Compute_Inc_InverseDomain.obj
+    │      │  │      compute_inc_inversedomain__genmod.f90
+    │      │  │      compute_inc_inversedomain__genmod.mod
+    │      │  │      Compute_Sct_Receiver.obj
+    │      │  │      compute_sct_receiver__genmod.f90
+    │      │  │      compute_sct_receiver__genmod.mod
+    │      │  │      compute_tot_inverse__genmod.f90
+    │      │  │      compute_tot_inverse__genmod.mod
+    │      │  │      Console1.exe
+    │      │  │      Console1.exe.intermediate.manifest
+    │      │  │      Console1.pdb
+    │      │  │      elem__genmod.f90
+    │      │  │      elem__genmod.mod
+    │      │  │      fftpara.mod
+    │      │  │      FFT_2DGreen.obj
+    │      │  │      FFT_2DJ.obj
+    │      │  │      fr__genmod.f90
+    │      │  │      fr__genmod.mod
+    │      │  │      fun0a__genmod.f90
+    │      │  │      fun0a__genmod.mod
+    │      │  │      fun1a__genmod.f90
+    │      │  │      fun1a__genmod.mod
+    │      │  │      fun2a__genmod.f90
+    │      │  │      fun2a__genmod.mod
+    │      │  │      fun3a__genmod.f90
+    │      │  │      fun3a__genmod.mod
+    │      │  │      fun4a__genmod.f90
+    │      │  │      fun4a__genmod.mod
+    │      │  │      fun5a__genmod.f90
+    │      │  │      fun5a__genmod.mod
+    │      │  │      gejfft__genmod.f90
+    │      │  │      gejfft__genmod.mod
+    │      │  │      gejs2s__genmod.f90
+    │      │  │      gejs2s__genmod.mod
+    │      │  │      globalpara.mod
+    │      │  │      global_para_var.obj
+    │      │  │      gq32a__genmod.f90
+    │      │  │      gq32a__genmod.mod
+    │      │  │      greenonepointehj__genmod.f90
+    │      │  │      greenonepointehj__genmod.mod
+    │      │  │      greenonepointej_i2i__genmod.f90
+    │      │  │      greenonepointej_i2i__genmod.mod
+    │      │  │      greensfunction_compehj_by_interp__genmod.f90
+    │      │  │      greensfunction_compehj_by_interp__genmod.mod
+    │      │  │      greensfunction_compehj__genmod.f90
+    │      │  │      greensfunction_compehj__genmod.mod
+    │      │  │      greensfunction_compej_i2i_by_interp__genmod.f90
+    │      │  │      greensfunction_compej_i2i_by_interp__genmod.mod
+    │      │  │      greensfunction_compej_i2i__genmod.f90
+    │      │  │      greensfunction_compej_i2i__genmod.mod
+    │      │  │      iln__genmod.f90
+    │      │  │      iln__genmod.mod
+    │      │  │      initialize__genmod.f90
+    │      │  │      initialize__genmod.mod
+    │      │  │      inputimpedance__genmod.f90
+    │      │  │      inputimpedance__genmod.mod
+    │      │  │      insegarz__genmod.f90
+    │      │  │      insegarz__genmod.mod
+    │      │  │      interpolation.obj
+    │      │  │      interpolationsetup__genmod.f90
+    │      │  │      interpolationsetup__genmod.mod
+    │      │  │      interpolation_compehj__genmod.f90
+    │      │  │      interpolation_compehj__genmod.mod
+    │      │  │      interpolation_compej_i2i__genmod.f90
+    │      │  │      interpolation_compej_i2i__genmod.mod
+    │      │  │      inv4__genmod.f90
+    │      │  │      inv4__genmod.mod
+    │      │  │      Inversion_common.obj
+    │      │  │      IRLS.obj
+    │      │  │      jfft__genmod.f90
+    │      │  │      jfft__genmod.mod
+    │      │  │      layerno2__genmod.f90
+    │      │  │      layerno2__genmod.mod
+    │      │  │      lineinteehj__genmod.f90
+    │      │  │      lineinteehj__genmod.mod
+    │      │  │      lineinteej_i2i__genmod.f90
+    │      │  │      lineinteej_i2i__genmod.mod
+    │      │  │      loadprepareddata1st__genmod.f90
+    │      │  │      loadprepareddata1st__genmod.mod
+    │      │  │      loadprepareddata2nd__genmod.f90
+    │      │  │      loadprepareddata2nd__genmod.mod
+    │      │  │      LoadSavePreparedData.obj
+    │      │  │      Main.obj
+    │      │  │      mkl_dfti.mod
+    │      │  │      mkl_dfti.obj
+    │      │  │      mkl_dft_type.mod
+    │      │  │      pcg__genmod.f90
+    │      │  │      pcg__genmod.mod
+    │      │  │      process_ckz__genmod.f90
+    │      │  │      process_ckz__genmod.mod
+    │      │  │      ReadInput.obj
+    │      │  │      readinputparameter1__genmod.f90
+    │      │  │      readinputparameter1__genmod.mod
+    │      │  │      readinputparameter2__genmod.f90
+    │      │  │      readinputparameter2__genmod.mod
+    │      │  │      readmeasureddata__genmod.f90
+    │      │  │      readmeasureddata__genmod.mod
+    │      │  │      Reflection.obj
+    │      │  │      refl__genmod.f90
+    │      │  │      refl__genmod.mod
+    │      │  │      r_left__genmod.f90
+    │      │  │      r_left__genmod.mod
+    │      │  │      r_right__genmod.f90
+    │      │  │      r_right__genmod.mod
+    │      │  │      saveinvpara__genmod.f90
+    │      │  │      saveinvpara__genmod.mod
+    │      │  │      savemeasureddata__genmod.f90
+    │      │  │      savemeasureddata__genmod.mod
+    │      │  │      saveprepareddata1st__genmod.f90
+    │      │  │      saveprepareddata1st__genmod.mod
+    │      │  │      saveprepareddata2nd__genmod.f90
+    │      │  │      saveprepareddata2nd__genmod.mod
+    │      │  │      savesct__genmod.f90
+    │      │  │      savesct__genmod.mod
+    │      │  │      savetruepara__genmod.f90
+    │      │  │      savetruepara__genmod.mod
+    │      │  │      SpatialGreenEHJ.obj
+    │      │  │      SpatialGreenEJ_I2I.obj
+    │      │  │      spectralehj__genmod.f90
+    │      │  │      spectralehj__genmod.mod
+    │      │  │      spectralej_i2i__genmod.f90
+    │      │  │      spectralej_i2i__genmod.mod
+    │      │  │      SpectralGreenEHJ.obj
+    │      │  │      SpectralGreenEJ_I2I.obj
+    │      │  │      updatapara__genmod.f90
+    │      │  │      updatapara__genmod.mod
+    │      │  │      VBIM.obj
+    │      │  │      vbim__genmod.f90
+    │      │  │      vbim__genmod.mod
+    │      │  │      zk24__genmod.f90
+    │      │  │      zk24__genmod.mod
+    │      │  │      zk32__genmod.f90
+    │      │  │      zk32__genmod.mod
+    │      │  │      
+    │      │  └─x64
+    │      │      ├─Debug
+    │      │      │      assembleelem__genmod.f90
+    │      │      │      assembleelem__genmod.mod
+    │      │      │      assemblegreen__genmod.f90
+    │      │      │      assemblegreen__genmod.mod
+    │      │      │      AssembleMatrixL.obj
+    │      │      │      assemblematrixl__genmod.f90
+    │      │      │      assemblematrixl__genmod.mod
+    │      │      │      BCGSFFT.obj
+    │      │      │      bcgsfft__genmod.f90
+    │      │      │      bcgsfft__genmod.mod
+    │      │      │      bessel.obj
+    │      │      │      bessel__genmod.f90
+    │      │      │      bessel__genmod.mod
+    │      │      │      bes__genmod.f90
+    │      │      │      bes__genmod.mod
+    │      │      │      BIM.obj
+    │      │      │      bim__genmod.f90
+    │      │      │      bim__genmod.mod
+    │      │      │      bslsdr__genmod.f90
+    │      │      │      bslsdr__genmod.mod
+    │      │      │      BuildLog.htm
+    │      │      │      cg__genmod.f90
+    │      │      │      cg__genmod.mod
+    │      │      │      chebev__genmod.f90
+    │      │      │      chebev__genmod.mod
+    │      │      │      chebft__genmod.f90
+    │      │      │      chebft__genmod.mod
+    │      │      │      check_assemble__genmod.f90
+    │      │      │      check_assemble__genmod.mod
+    │      │      │      CommonProgs.obj
+    │      │      │      computegej_invtoinv__genmod.f90
+    │      │      │      computegej_invtoinv__genmod.mod
+    │      │      │      ComputeGreen_Inverse_to_Inverse.obj
+    │      │      │      ComputeGreen_Sct_Receiver.obj
+    │      │      │      computegreen_sct_receiver__genmod.f90
+    │      │      │      computegreen_sct_receiver__genmod.mod
+    │      │      │      computeinterpolationparagehj__genmod.f90
+    │      │      │      computeinterpolationparagehj__genmod.mod
+    │      │      │      computelj__genmod.f90
+    │      │      │      computelj__genmod.mod
+    │      │      │      computer_error__genmod.f90
+    │      │      │      computer_error__genmod.mod
+    │      │      │      computer_modelmisfit__genmod.f90
+    │      │      │      computer_modelmisfit__genmod.mod
+    │      │      │      Compute_Inc_InverseDomain.obj
+    │      │      │      compute_inc_inversedomain__genmod.f90
+    │      │      │      compute_inc_inversedomain__genmod.mod
+    │      │      │      Compute_Sct_Receiver.obj
+    │      │      │      compute_sct_receiver__genmod.f90
+    │      │      │      compute_sct_receiver__genmod.mod
+    │      │      │      compute_tot_inverse__genmod.f90
+    │      │      │      compute_tot_inverse__genmod.mod
+    │      │      │      Console1.exe
+    │      │      │      Console1.exe.intermediate.manifest
+    │      │      │      Console1.pdb
+    │      │      │      elem__genmod.f90
+    │      │      │      elem__genmod.mod
+    │      │      │      fftpara.mod
+    │      │      │      FFT_2DGreen.obj
+    │      │      │      FFT_2DJ.obj
+    │      │      │      fun0a__genmod.f90
+    │      │      │      fun0a__genmod.mod
+    │      │      │      fun1a__genmod.f90
+    │      │      │      fun1a__genmod.mod
+    │      │      │      fun2a__genmod.f90
+    │      │      │      fun2a__genmod.mod
+    │      │      │      fun3a__genmod.f90
+    │      │      │      fun3a__genmod.mod
+    │      │      │      fun4a__genmod.f90
+    │      │      │      fun4a__genmod.mod
+    │      │      │      fun5a__genmod.f90
+    │      │      │      fun5a__genmod.mod
+    │      │      │      gejfft__genmod.f90
+    │      │      │      gejfft__genmod.mod
+    │      │      │      gejs2s__genmod.f90
+    │      │      │      gejs2s__genmod.mod
+    │      │      │      globalpara.mod
+    │      │      │      global_para_var.obj
+    │      │      │      gq32a__genmod.f90
+    │      │      │      gq32a__genmod.mod
+    │      │      │      greenonepointehj__genmod.f90
+    │      │      │      greenonepointehj__genmod.mod
+    │      │      │      greenonepointej_i2i__genmod.f90
+    │      │      │      greenonepointej_i2i__genmod.mod
+    │      │      │      greensfunction_compehj_by_interp__genmod.f90
+    │      │      │      greensfunction_compehj_by_interp__genmod.mod
+    │      │      │      greensfunction_compehj__genmod.f90
+    │      │      │      greensfunction_compehj__genmod.mod
+    │      │      │      greensfunction_compej_i2i_by_interp__genmod.f90
+    │      │      │      greensfunction_compej_i2i_by_interp__genmod.mod
+    │      │      │      greensfunction_compej_i2i__genmod.f90
+    │      │      │      greensfunction_compej_i2i__genmod.mod
+    │      │      │      iln__genmod.f90
+    │      │      │      iln__genmod.mod
+    │      │      │      initialize__genmod.f90
+    │      │      │      initialize__genmod.mod
+    │      │      │      inputimpedance__genmod.f90
+    │      │      │      inputimpedance__genmod.mod
+    │      │      │      insegarz__genmod.f90
+    │      │      │      insegarz__genmod.mod
+    │      │      │      interpolation.obj
+    │      │      │      interpolationsetup__genmod.f90
+    │      │      │      interpolationsetup__genmod.mod
+    │      │      │      interpolation_compehj__genmod.f90
+    │      │      │      interpolation_compehj__genmod.mod
+    │      │      │      interpolation_compej_i2i__genmod.f90
+    │      │      │      interpolation_compej_i2i__genmod.mod
+    │      │      │      Inversion_common.obj
+    │      │      │      jfft__genmod.f90
+    │      │      │      jfft__genmod.mod
+    │      │      │      layerno2__genmod.f90
+    │      │      │      layerno2__genmod.mod
+    │      │      │      lineinteehj__genmod.f90
+    │      │      │      lineinteehj__genmod.mod
+    │      │      │      lineinteej_i2i__genmod.f90
+    │      │      │      lineinteej_i2i__genmod.mod
+    │      │      │      loadprepareddata1st__genmod.f90
+    │      │      │      loadprepareddata1st__genmod.mod
+    │      │      │      loadprepareddata2nd__genmod.f90
+    │      │      │      loadprepareddata2nd__genmod.mod
+    │      │      │      LoadSavePreparedData.obj
+    │      │      │      Main.obj
+    │      │      │      mkl_dfti.mod
+    │      │      │      mkl_dfti.obj
+    │      │      │      mkl_dft_type.mod
+    │      │      │      pcg__genmod.f90
+    │      │      │      pcg__genmod.mod
+    │      │      │      process_ckz__genmod.f90
+    │      │      │      process_ckz__genmod.mod
+    │      │      │      ReadInput.obj
+    │      │      │      readinputparameter1__genmod.f90
+    │      │      │      readinputparameter1__genmod.mod
+    │      │      │      readinputparameter2__genmod.f90
+    │      │      │      readinputparameter2__genmod.mod
+    │      │      │      readmeasureddata__genmod.f90
+    │      │      │      readmeasureddata__genmod.mod
+    │      │      │      read_sct__genmod.f90
+    │      │      │      read_sct__genmod.mod
+    │      │      │      Reflection.obj
+    │      │      │      refl__genmod.f90
+    │      │      │      refl__genmod.mod
+    │      │      │      r_left__genmod.f90
+    │      │      │      r_left__genmod.mod
+    │      │      │      r_right__genmod.f90
+    │      │      │      r_right__genmod.mod
+    │      │      │      saveinvpara__genmod.f90
+    │      │      │      saveinvpara__genmod.mod
+    │      │      │      savemeasureddata__genmod.f90
+    │      │      │      savemeasureddata__genmod.mod
+    │      │      │      saveprepareddata1st__genmod.f90
+    │      │      │      saveprepareddata1st__genmod.mod
+    │      │      │      saveprepareddata2nd__genmod.f90
+    │      │      │      saveprepareddata2nd__genmod.mod
+    │      │      │      savesct__genmod.f90
+    │      │      │      savesct__genmod.mod
+    │      │      │      savetruepara__genmod.f90
+    │      │      │      savetruepara__genmod.mod
+    │      │      │      SpatialGreenEHJ.obj
+    │      │      │      SpatialGreenEJ_I2I.obj
+    │      │      │      spectralehj__genmod.f90
+    │      │      │      spectralehj__genmod.mod
+    │      │      │      spectralej_i2i__genmod.f90
+    │      │      │      spectralej_i2i__genmod.mod
+    │      │      │      SpectralGreenEHJ.obj
+    │      │      │      SpectralGreenEJ_I2I.obj
+    │      │      │      updatapara__genmod.f90
+    │      │      │      updatapara__genmod.mod
+    │      │      │      zk24__genmod.f90
+    │      │      │      zk24__genmod.mod
+    │      │      │      zk32__genmod.f90
+    │      │      │      zk32__genmod.mod
+    │      │      │      
+    │      │      └─Release
+    │      │              AsympDW.obj
+    │      │              AsympDW_correct.obj
+    │      │              BCGSFFT.obj
+    │      │              bessel.obj
+    │      │              BuildLog.htm
+    │      │              CommonProgs.obj
+    │      │              ComputeGreen_Inverse_to_Inverse.obj
+    │      │              Compute_Inc_InverseDomain.obj
+    │      │              Compute_Sct_Receiver.obj
+    │      │              Console1.exe
+    │      │              Console1.exe.intermediate.manifest
+    │      │              fftpara.mod
+    │      │              FFT_3DGreen.obj
+    │      │              FFT_3DJandM.obj
+    │      │              globalpara.mod
+    │      │              global_para_var.obj
+    │      │              interpolation.obj
+    │      │              interpolationsct.obj
+    │      │              LoadSavePreparedData.obj
+    │      │              Main.obj
+    │      │              mkl_dfti.mod
+    │      │              mkl_dfti.obj
+    │      │              mkl_dft_type.mod
+    │      │              ReadInput.obj
+    │      │              Reflection.obj
+    │      │              SpatialGreenEJ.obj
+    │      │              SpatialGreenEJ_Inverse_to_inverse.obj
+    │      │              SpatialGreenHJ.obj
+    │      │              SpatialGreenHJ_Inverse_to_inverse.obj
+    │      │              SpatialGreensct.obj
+    │      │              SpectralGreen.obj
+    │      │              
+    │      ├─input
+    │      │  │  cell.inp
+    │      │  │  Esctz_fre1.dat
+    │      │  │  forwardconfig.inp
+    │      │  │  freq.inp
+    │      │  │  generatereceiver.m
+    │      │  │  generatesupport.m
+    │      │  │  index.inp
+    │      │  │  inverseconfig.inp
+    │      │  │  inversedomain.inp
+    │      │  │  layerconfig.inp
+    │      │  │  rloc.inp
+    │      │  │  scatterer.inp
+    │      │  │  support.inp
+    │      │  │  tloc.inp
+    │      │  │  
+    │      │  └─measureddata
+    │      │          cell.inp
+    │      │          Esctz_fre1.dat
+    │      │          Esctz_fre1_.dat
+    │      │          forwardconfig.inp
+    │      │          freq.inp
+    │      │          index.inp
+    │      │          inverseconfig.inp
+    │      │          inversedomain.inp
+    │      │          layerconfig.inp
+    │      │          rloc.inp
+    │      │          scatterer.inp
+    │      │          support.inp
+    │      │          tloc.inp
+    │      │          
+    │      └─output
+    │              check.m
+    │              datamisfit.m
+    │              modelmisfit.m
+    │              PCA_solver.py
+    │              result.m
+    │              time.m
+    │              
+    ├─model
+    │  │  gendata.py
+    │  │  gendata_test.py
+    │  │  main.py
+    │  │  main_test.py
+    │  │  model1.py
+    │  │  model2.py
+    │  │  
+    │  └─__pycache__
+    │          gendata.cpython-37.pyc
+    │          gendata.cpython-38.pyc
+    │          model.cpython-37.pyc
+    │          model.cpython-38.pyc
+    │          model1.cpython-38.pyc
+    │          model2.cpython-38.pyc
+    │          
+    └─test
+        │  gendata.py
+        │  main_test.py
+        │  model1.py
+        │  model2.py
+        │  
+        └─__pycache__
+                gendata.cpython-37.pyc
+                gendata.cpython-38.pyc
+                model1.cpython-37.pyc
+                model1.cpython-38.pyc
+                model2.cpython-37.pyc
+                model2.cpython-38.pyc
+                
